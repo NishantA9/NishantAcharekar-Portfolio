@@ -85,7 +85,7 @@ export const skills = [
 export const experience = [
     {
     role: "Streamer & Content Creator",
-    company: "Rebecca Everlene Trust Company",
+    company: "FireEmperor - YouTube",
     place: "Remote, India",
     date: "Dec 2016 – Present",
     logo: "https://raw.githubusercontent.com/NishantA9/portfolio-images/refs/heads/main/LOGO.png",
