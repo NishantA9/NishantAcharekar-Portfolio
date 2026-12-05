@@ -190,6 +190,15 @@ export const education = [
 ];
 
 export const projects = [
+
+  {
+    title: "Crypto-Dashboard",
+    category: "Web App",
+    date: "Dec 2026",
+    desc: "A Figma-based dashboard design based on cryptocurrency market data.",
+    image: "/images/Investment-Portfolio-Dashboard.png",
+    link: "https://www.figma.com/design/sxy33nQ7uc2qWp9BowUwbD/Noor-Dashboard---Figma-Recreation?node-id=0-1&t=xDtBHoP8qoeAIWjL-1",
+  },
   {
     title: "Coca-Cola Drink Page",
     category: "Web App",
@@ -205,6 +214,14 @@ export const projects = [
     desc: "A Portfolio website (V2) built with React & Claude, showcasing my skills, experience, and projects in a visually appealing and interactive manner.",
     image: "/images/NishantP2.png",
     link: "https://github.com/NishantA9/NishantAcharekar-Portfolio",
+  },
+  {
+    title: "RootLabs-Gummies-AD-Flow",
+    category: "Web App",
+    date: "Nov 2026",
+    desc: "A Figma-based design based on the needs of the RootLabs Gummies AD Flow.",
+    image: "/images/RootLabs-Gummies-AD-Flow.png",
+    link: "https://www.figma.com/design/UFhohPgIOJ1IjKQtLTq68q/Root-Labs-Sleep-Gummies---Concepts?node-id=0-1&t=TlX6sZS9bRyvHLIi-1",
   },
   {
     title: "Nishant Acharekar Portfolio Version 1",
