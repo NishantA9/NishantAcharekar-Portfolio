@@ -190,7 +190,14 @@ export const education = [
 ];
 
 export const projects = [
-
+  {
+    title: "How Statusphere Works",
+    category: "Web App",
+    date: "Dec 2026",
+    desc: "A Canva-based dashboard design based on How Statusphere Works for mobile version. 4 pages of design with visual appeal.",
+    image: "/images/statusphere.png",
+    link: "https://canva.link/v8y8hhjiap0zlmt",
+  },
   {
     title: "Crypto-Dashboard",
     category: "Web App",
@@ -417,6 +424,7 @@ export const creative = [
 
   // Thumbnails
   { title: "Genshin Impact Event Thumbnail", category: "Thumbnails", image: "/images/tb1.png" },
+  { title: "Fe-Tsaritsa-Danica Thumbnail", category: "Thumbnails", image: "/images/fe-tsaritsa-danica.png" }, 
   { title: "Valorant Thumbnail", category: "Thumbnails", image: "/images/tb2.png" },
   { title: "Genshin Archon Quest Thumbnail", category: "Thumbnails", image: "/images/tb3.png" },
   { title: "Genshin Impact Banner Thumbnail 2", category: "Thumbnails", image: "/images/tb4.png" },
