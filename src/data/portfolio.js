@@ -191,6 +191,14 @@ export const education = [
 
 export const projects = [
   {
+    title: "AveFold Profile Page",
+    category: "Web App",
+    date: "Dec 2026",
+    desc: "A Simple Profile Page of Candidate made for AveFold as a part of their assignment.",
+    image: "/images/AveFold-Profile-ProjCard.png",
+    link: "https://github.com/NishantA9/AveFold-Proj",
+  },
+  {
     title: "How Statusphere Works",
     category: "Web App",
     date: "Dec 2026",
